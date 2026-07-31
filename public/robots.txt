@@ -1,0 +1,46 @@
+# ==========================================
+# WowCalculators - Advanced SEO Robots.txt
+# ==========================================
+
+# ------------------------------------------
+# 1. Primary Search Engine Bots (100% Access)
+# ------------------------------------------
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Slurp
+User-agent: DuckDuckBot
+User-agent: Baiduspider
+User-agent: YandexBot
+User-agent: *
+Allow: /
+
+# ------------------------------------------
+# 2. Block Crawl Bloat & System Files
+# ------------------------------------------
+# Prevent indexing of dynamic query parameters to avoid duplicate content penalties
+Disallow: /*?*
+Disallow: /*&*
+
+# Block internal/admin paths (if any backend is ever attached)
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /config/
+
+# ------------------------------------------
+# 3. Explicit File Type Allowances
+# ------------------------------------------
+# Ensure search engines can render the page correctly by allowing assets
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.svg$
+Allow: /*.woff2$
+
+# ------------------------------------------
+# 4. XML Sitemaps
+# ------------------------------------------
+# Pointing bots directly to the master sitemap index
+Sitemap: http://wowcalculators.in/sitemap-index.xml

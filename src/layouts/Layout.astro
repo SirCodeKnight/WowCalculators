@@ -1,0 +1,190 @@
+---
+import '../styles/global.css';
+import LiveSearch from '../components/LiveSearch.tsx';
+import HumbleMessage from '../components/HumbleMessage.tsx';
+
+interface Props {
+	title: string;
+	description?: string;
+	canonicalSlug?: string;
+	ogImage?: string;
+	jsonLd?: object | object[];
+	hideBanner?: boolean;
+}
+
+const {
+	title,
+	description = "Free online calculators for finance, math, health, and more. Instant results, beautiful UI, 100% free.",
+	canonicalSlug = "",
+	ogImage = "/images/og-default.png",
+	jsonLd,
+	hideBanner = false
+} = Astro.props;
+
+const siteUrl = "http://wowcalculators.in";
+const canonicalUrl = `${siteUrl}/${canonicalSlug}`.replace(/\/+$/, '') || siteUrl;
+const fullOgImage = ogImage.startsWith('http') ? ogImage : `${siteUrl}${ogImage}`;
+
+// Default site-wide JSON-LD schemas
+const websiteSchema = {
+	"@context": "https://schema.org",
+	"@type": "WebSite",
+	"name": "WowCalculators",
+	"url": siteUrl,
+	"description": "Free online calculators for finance, math, health, and more.",
+	"potentialAction": {
+		"@type": "SearchAction",
+		"target": {
+			"@type": "EntryPoint",
+			"urlTemplate": `${siteUrl}/search?q={search_term_string}`
+		},
+		"query-input": "required name=search_term_string"
+	}
+};
+
+const orgSchema = {
+	"@context": "https://schema.org",
+	"@type": "Organization",
+	"name": "WowCalculators",
+	"url": siteUrl,
+	"logo": `${siteUrl}/favicon.svg`,
+	"sameAs": []
+};
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="description" content={description} />
+		<meta name="author" content="WowCalculators" />
+		<meta name="theme-color" content="#4f46e5" />
+		<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+		<!-- Canonical -->
+		<link rel="canonical" href={canonicalUrl} />
+
+		<!-- Open Graph -->
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="WowCalculators" />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:url" content={canonicalUrl} />
+		<meta property="og:image" content={fullOgImage} />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:locale" content="en_US" />
+
+		<!-- Twitter Card -->
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content={title} />
+		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content={fullOgImage} />
+
+		<!-- Hreflang for GEO -->
+		<link rel="alternate" hreflang="en" href={canonicalUrl} />
+		<link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+		<!-- Favicon -->
+		<link rel="icon" type="image/png" href="/favicon.png" />
+		<link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+		<!-- Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+		<title>{title}</title>
+
+		<!-- JSON-LD: WebSite + Organization (site-wide) -->
+		<script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
+		<script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
+
+		<!-- JSON-LD: Page-specific -->
+		{jsonLd && (
+			Array.isArray(jsonLd)
+				? jsonLd.map((schema: object) => (
+					<script type="application/ld+json" set:html={JSON.stringify(schema)} />
+				))
+				: <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+		)}
+
+		<!-- Google Analytics (GA4) Placeholder -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+		<script is:inline>
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'G-XXXXXXXXXX');
+		</script>
+	</head>
+	<body class="bg-white">
+		<div style="font-family: Arial, sans-serif; min-height: 100vh;">
+			<HumbleMessage client:load />
+
+			<!-- Top Dark Blue Bar -->
+			<div style="background-color: #1b3d61; height: 16px; width: 100%;"></div>
+
+			{!hideBanner && (
+				<div class="bg-cover bg-center bg-no-repeat px-4 py-8 sm:px-12 sm:py-12 flex justify-end items-center border-b border-gray-300" style="background-image: url('/images/whiteboard_math.png'); background-color: #dbe4ef;">
+					
+					{/* Heading and Search */}
+					<div class="bg-white/90 p-6 rounded-xl shadow-md backdrop-blur-md max-w-full flex flex-col gap-4">
+						<a href="/" style="text-decoration: none;">
+							<div style="color: #0d3a73; font-size: 32px; font-weight: 900; letter-spacing: -0.5px;">Wow<span style="color: #36669c;">Calculators</span></div>
+						</a>
+						<LiveSearch client:load />
+					</div>
+					
+				</div>
+			)}
+
+			<main class="w-full min-h-[50vh]">
+				<slot />
+			</main>
+
+			<!-- SEO Internal Linking Footer -->
+			<footer class="bg-[#1b3d61] text-gray-300 py-12 px-6 mt-16 border-t-[10px] border-[#36669c]">
+				<div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+					
+					<div>
+						<h3 class="text-white text-lg font-bold mb-4">WowCalculators</h3>
+						<p class="text-sm text-gray-400 mb-4">The world's most accurate, free online web tools and calculators for finance, health, mathematics, and everyday life.</p>
+						<p class="text-sm text-gray-400">&copy; {new Date().getFullYear()} WowCalculators. All rights reserved.</p>
+					</div>
+
+					<div>
+						<h3 class="text-white text-lg font-bold mb-4">Popular Categories</h3>
+						<ul class="text-sm space-y-2">
+							<li><a href="/#financial" class="hover:text-white transition-colors">Financial Calculators</a></li>
+							<li><a href="/#fitness" class="hover:text-white transition-colors">Health & Fitness Calculators</a></li>
+							<li><a href="/#math" class="hover:text-white transition-colors">Mathematics Calculators</a></li>
+							<li><a href="/#other" class="hover:text-white transition-colors">Everyday Tools</a></li>
+						</ul>
+					</div>
+
+					<div>
+						<h3 class="text-white text-lg font-bold mb-4">Top Calculators</h3>
+						<ul class="text-sm space-y-2 mb-8">
+							<li><a href="/bmi-calculator/" class="hover:text-white transition-colors">BMI Calculator</a></li>
+							<li><a href="/mortgage-calculator/" class="hover:text-white transition-colors">Mortgage Calculator</a></li>
+							<li><a href="/scientific-calculator/" class="hover:text-white transition-colors">Scientific Calculator</a></li>
+							<li><a href="/auto-loan-calculator/" class="hover:text-white transition-colors">Auto Loan Calculator</a></li>
+							<li><a href="/calorie-calculator/" class="hover:text-white transition-colors">Calorie Calculator</a></li>
+						</ul>
+						
+						<h3 class="text-white text-lg font-bold mb-4">Company</h3>
+						<ul class="text-sm space-y-2">
+							<li><a href="/about-us" class="hover:text-white transition-colors">About Us</a></li>
+							<li><a href="/contact-us" class="hover:text-white transition-colors">Contact Us</a></li>
+							<li><a href="/privacy-policy" class="hover:text-white transition-colors">Privacy Policy</a></li>
+							<li><a href="/terms-conditions" class="hover:text-white transition-colors">Terms & Conditions</a></li>
+						</ul>
+					</div>
+
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>

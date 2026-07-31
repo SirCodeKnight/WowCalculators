@@ -1,0 +1,61 @@
+---
+import Layout from '../layouts/Layout.astro';
+import calculatorsData from '../data/calculators.json';
+
+const publishedCalculators = calculatorsData.filter(c => c.status === 'published');
+---
+
+<Layout
+	title="Search Calculators"
+	description="Search our directory of free online calculators."
+	hideBanner={false}
+>
+	<div style="font-family: Arial, sans-serif; padding: 20px; max-width: 900px; margin: 0 auto;">
+		<h2 style="color: #0d3a73; margin-bottom: 20px;">Search Results for "<span id="search-query-display"></span>"</h2>
+		
+		<div id="no-results" style="display: none; padding: 20px; background: #fff3f3; border: 1px solid #ffcccc; color: #cc0000; margin-bottom: 20px;">
+			No calculators found matching your search. Try different keywords.
+		</div>
+
+		<ul id="search-results-list" style="list-style-type: none; padding: 0; margin: 0;">
+			{publishedCalculators.map(calc => (
+				<li class="calc-item" data-title={calc.title.toLowerCase()} data-desc={calc.description.toLowerCase()} style="margin-bottom: 15px; border-bottom: 1px solid #eee; padding-bottom: 15px; display: none;">
+					<a href={`/${calc.id}/`} style="color: #0066cc; text-decoration: none; font-size: 18px; font-weight: bold;">{calc.title}</a>
+					<p style="margin: 5px 0 0 0; color: #555; font-size: 14px;">{calc.description}</p>
+				</li>
+			))}
+		</ul>
+	</div>
+
+	<script is:inline>
+		document.addEventListener('DOMContentLoaded', () => {
+			const params = new URLSearchParams(window.location.search);
+			const query = params.get('q');
+			
+			if (!query) {
+				document.getElementById('search-query-display').textContent = '...';
+				return;
+			}
+			
+			const lowerQuery = query.toLowerCase();
+			document.getElementById('search-query-display').textContent = query;
+			
+			const items = document.querySelectorAll('.calc-item');
+			let found = false;
+			
+			items.forEach(item => {
+				const title = item.getAttribute('data-title');
+				const desc = item.getAttribute('data-desc');
+				
+				if (title.includes(lowerQuery) || desc.includes(lowerQuery)) {
+					item.style.display = 'block';
+					found = true;
+				}
+			});
+			
+			if (!found) {
+				document.getElementById('no-results').style.display = 'block';
+			}
+		});
+	</script>
+</Layout>

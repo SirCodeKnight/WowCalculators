@@ -1,0 +1,26 @@
+---
+import Layout from '../layouts/Layout.astro';
+import calculatorsData from '../data/calculators.json';
+
+const calculators = calculatorsData.filter(calc => calc.category === 'financial' && calc.status === 'published');
+---
+
+<Layout title="Financial Calculators - wowcalculator" description="A collection of the world's most precise financial calculators.">
+	<div class="text-center mb-16">
+		<h1 class="text-5xl font-extrabold tracking-tight mb-4 text-gray-900">
+			Financial <span class="text-black/60">Calculators.</span>
+		</h1>
+		<p class="text-xl text-gray-500 max-w-2xl mx-auto">
+			Plan your future with our precise, easy-to-use financial tools.
+		</p>
+	</div>
+
+	<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+		{calculators.map(calc => (
+			<a href={`/${calc.id}/`} class="group block p-6 bg-white border border-gray-200 rounded-2xl hover:border-black hover:shadow-lg transition-all duration-200">
+				<h3 class="text-lg font-bold mb-2 text-gray-900 capitalize">{calc.title}</h3>
+				<p class="text-gray-500 text-sm line-clamp-2">{calc.description}</p>
+			</a>
+		))}
+	</div>
+</Layout>

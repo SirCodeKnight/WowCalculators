@@ -1,0 +1,116 @@
+---
+import Layout from '../layouts/Layout.astro';
+import calculatorsData from '../data/calculators.json';
+
+const publishedCalculators = calculatorsData.filter(c => c.status === 'published');
+
+const financialCalculators = publishedCalculators.filter(c => c.category === 'financial');
+const healthCalculators = publishedCalculators.filter(c => c.category === 'health' || c.category === 'fitness');
+const mathCalculators = publishedCalculators.filter(c => c.category === 'math');
+const chemistryCalculators = publishedCalculators.filter(c => c.category === 'chemistry');
+const physicsCalculators = publishedCalculators.filter(c => c.category === 'physics');
+const otherCalculators = publishedCalculators.filter(c => c.category === 'other');
+---
+
+<Layout
+	title="200+ Free Online Calculators – Fast, Accurate Tools for Daily Math & Finance"
+	description="Access over 200 free, highly accurate online calculators. From advanced scientific formulas and chemical equations to daily financial planning and health tracking, WowCalculators provides the ultimate toolset for professionals and students alike."
+>
+	<div style="font-family: Arial, sans-serif;">
+		
+		<!-- Main content columns -->
+		<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 40px; margin-top: 40px; padding: 0 20px; max-width: 1200px; margin-left: auto; margin-right: auto;">
+			
+			<!-- Financial Calculators -->
+			<div style="width: 220px;">
+				<div style="text-align: center; margin-bottom: 15px;">
+					<img src="/images/cat_financial.png" alt="Financial" style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover;" />
+				</div>
+				<h2 style="color: #208040; font-size: 18px; margin-bottom: 10px; font-weight: normal;">Financial Calculators</h2>
+				<ul style="list-style-type: none; padding: 0; margin: 0;">
+					{financialCalculators.map(calc => (
+						<li style="margin-bottom: 6px;">
+							<a href={`/${calc.id}/`} style="color: #0066cc; text-decoration: none; font-size: 14px;">{calc.title}</a>
+						</li>
+					))}
+				</ul>
+			</div>
+
+			<!-- Fitness & Health Calculators -->
+			<div style="width: 220px;">
+				<div style="text-align: center; margin-bottom: 15px;">
+					<img src="/images/cat_fitness.png" alt="Fitness & Health" style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover;" />
+				</div>
+				<h2 style="color: #208040; font-size: 18px; margin-bottom: 10px; font-weight: normal;">Fitness & Health Calculators</h2>
+				<ul style="list-style-type: none; padding: 0; margin: 0;">
+					{healthCalculators.map(calc => (
+						<li style="margin-bottom: 6px;">
+							<a href={`/${calc.id}/`} style="color: #0066cc; text-decoration: none; font-size: 14px;">{calc.title}</a>
+						</li>
+					))}
+				</ul>
+			</div>
+
+			<!-- Math Calculators -->
+			<div style="width: 220px;">
+				<div style="text-align: center; margin-bottom: 15px;">
+					<img src="/images/cat_math.png" alt="Math" style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover;" />
+				</div>
+				<h2 style="color: #208040; font-size: 18px; margin-bottom: 10px; font-weight: normal;">Math Calculators</h2>
+				<ul style="list-style-type: none; padding: 0; margin: 0;">
+					{mathCalculators.map(calc => (
+						<li style="margin-bottom: 6px;">
+							<a href={`/${calc.id}/`} style="color: #0066cc; text-decoration: none; font-size: 14px;">{calc.title}</a>
+						</li>
+					))}
+				</ul>
+			</div>
+
+			<!-- Chemistry Calculators -->
+			<div style="width: 220px;">
+				<div style="text-align: center; margin-bottom: 15px;">
+					<img src="/images/cat_chemistry.png" alt="Chemistry" style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover;" />
+				</div>
+				<h2 style="color: #208040; font-size: 18px; margin-bottom: 10px; font-weight: normal;">Chemistry Calculators</h2>
+				<ul style="list-style-type: none; padding: 0; margin: 0;">
+					{chemistryCalculators.map(calc => (
+						<li style="margin-bottom: 6px;">
+							<a href={`/${calc.id}/`} style="color: #0066cc; text-decoration: none; font-size: 14px;">{calc.title}</a>
+						</li>
+					))}
+				</ul>
+			</div>
+
+			<!-- Physics Calculators -->
+			<div style="width: 220px;">
+				<div style="text-align: center; margin-bottom: 15px;">
+					<img src="/images/cat_physics.png" alt="Physics" style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover;" />
+				</div>
+				<h2 style="color: #208040; font-size: 18px; margin-bottom: 10px; font-weight: normal;">Physics Calculators</h2>
+				<ul style="list-style-type: none; padding: 0; margin: 0;">
+					{physicsCalculators.map(calc => (
+						<li style="margin-bottom: 6px;">
+							<a href={`/${calc.id}/`} style="color: #0066cc; text-decoration: none; font-size: 14px;">{calc.title}</a>
+						</li>
+					))}
+				</ul>
+			</div>
+
+			<!-- Other Calculators -->
+			<div style="width: 220px;">
+				<div style="text-align: center; margin-bottom: 15px;">
+					<img src="/images/cat_other.png" alt="Other" style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover;" />
+				</div>
+				<h2 style="color: #208040; font-size: 18px; margin-bottom: 10px; font-weight: normal;">Other Calculators</h2>
+				<ul style="list-style-type: none; padding: 0; margin: 0;">
+					{otherCalculators.map(calc => (
+						<li style="margin-bottom: 6px;">
+							<a href={`/${calc.id}/`} style="color: #0066cc; text-decoration: none; font-size: 14px;">{calc.title}</a>
+						</li>
+					))}
+				</ul>
+			</div>
+
+		</div>
+	</div>
+</Layout>

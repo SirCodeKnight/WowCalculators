@@ -1,0 +1,20 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+	title="Server Error (500) | WowCalculators"
+	description="An internal server error occurred."
+	hideBanner={true}
+>
+	<div class="max-w-3xl mx-auto px-6 py-20 text-center font-sans">
+		<h1 class="text-6xl font-black text-[#cc0000] mb-4">500</h1>
+		<h2 class="text-2xl font-bold text-gray-800 mb-6">Internal Server Error</h2>
+		<p class="text-gray-600 mb-10 text-lg">We're sorry, but something went wrong on our end. Our engineering team has been notified.</p>
+		
+		<div class="space-x-4">
+			<a href="/" class="inline-block bg-[#36669c] text-white px-6 py-3 rounded font-bold hover:bg-[#1b3d61] transition-colors">Go to Homepage</a>
+			<a href="/contact-us" class="inline-block bg-gray-200 text-gray-800 px-6 py-3 rounded font-bold hover:bg-gray-300 transition-colors">Report Issue</a>
+		</div>
+	</div>
+</Layout>

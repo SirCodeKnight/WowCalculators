@@ -1,0 +1,921 @@
+[
+  {
+    "id": "mortgage-calculator",
+    "title": "Mortgage Calculator",
+    "description": "Free online mortgage calculator to estimate your monthly payments including taxes, insurance, PMI, and HOA fees.",
+    "seoTitle": "Free Mortgage Calculator: Monthly Payment, PMI & Taxes",
+    "category": "financial",
+    "icon": "home",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "auto-loan-calculator"
+    ]
+  },
+  {
+    "id": "auto-loan-calculator",
+    "title": "Auto Loan Calculator",
+    "description": "Free auto loan calculator to estimate monthly car payments. Account for trade-in value, down payment, sales tax, and dealer fees.",
+    "seoTitle": "Auto Loan Calculator: Car Payment Estimate with Taxes & Trade-in",
+    "category": "financial",
+    "icon": "car",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "mortgage-calculator"
+    ]
+  },
+  {
+    "id": "bmi-calculator",
+    "title": "BMI Calculator",
+    "description": "Calculate your Body Mass Index (BMI) instantly. See where you fall on the CDC healthy weight range based on your age and height.",
+    "seoTitle": "BMI Calculator: Check Your Body Mass Index & Healthy Weight",
+    "category": "health",
+    "icon": "activity",
+    "isEmbeddable": false,
+    "status": "published",
+    "related": [
+      "calorie-calculator"
+    ]
+  },
+  {
+    "id": "calorie-calculator",
+    "title": "Calorie Calculator",
+    "description": "Calculate your daily calorie needs for weight loss, maintenance, or muscle gain. Includes macronutrient breakdown.",
+    "seoTitle": "Calorie Calculator: TDEE & Daily Calorie Needs",
+    "category": "health",
+    "icon": "flame",
+    "isEmbeddable": false,
+    "status": "published",
+    "related": [
+      "bmi-calculator"
+    ]
+  },
+  {
+    "id": "loan-calculator",
+    "title": "Loan Calculator",
+    "description": "Calculate monthly payments and see a visual amortization schedule for any loan. See how extra payments save you money and time.",
+    "seoTitle": "Loan Calculator: Monthly Payment & Amortization Schedule",
+    "category": "financial",
+    "icon": "landmark",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "mortgage-calculator",
+      "auto-loan-calculator"
+    ]
+  },
+  {
+    "id": "percentage-calculator",
+    "title": "Percentage Calculator",
+    "description": "Calculate percentages instantly with step-by-step math breakdowns. Find percentage increase, decrease, and parts of a whole.",
+    "seoTitle": "Percentage Calculator: Step-by-Step Math Breakdown",
+    "category": "math",
+    "icon": "percent",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": []
+  },
+  {
+    "id": "age-calculator",
+    "title": "Age Calculator",
+    "description": "Calculate your exact age in years, months, weeks, and days. Includes a live countdown to your next birthday.",
+    "seoTitle": "Age Calculator: How Old Am I? (Years, Months, Days)",
+    "category": "other",
+    "icon": "calendar",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": []
+  },
+  {
+    "id": "scientific-calculator",
+    "title": "Scientific Calculator",
+    "description": "Free online scientific calculator. Advanced features include trigonometry, logarithms, exponents, and more.",
+    "seoTitle": "Scientific Calculator: Free Online Math Tool",
+    "category": "math",
+    "icon": "calculator",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "percentage-calculator"
+    ]
+  },
+  {
+    "id": "salary-calculator",
+    "title": "Salary Calculator",
+    "description": "Convert between hourly, daily, weekly, and annual salary. Calculate your gross income based on your specific working hours.",
+    "seoTitle": "Salary Calculator: Hourly to Annual Income Converter",
+    "category": "financial",
+    "icon": "briefcase",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": []
+  },
+  {
+    "id": "fraction-calculator",
+    "title": "Fraction Calculator",
+    "description": "Add, subtract, multiply, and divide fractions. Supports mixed numbers and shows step-by-step mathematical breakdowns.",
+    "seoTitle": "Fraction Calculator: Step-by-Step Math Solver",
+    "category": "math",
+    "icon": "divide",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "scientific-calculator",
+      "percentage-calculator"
+    ]
+  },
+  {
+    "id": "random-number-generator",
+    "title": "Random Number Generator",
+    "description": "Generate completely random numbers instantly. Pick a number between 1 and 100, allow or remove duplicates, and sort your results.",
+    "seoTitle": "Random Number Generator: Unbiased Number Picker",
+    "category": "math",
+    "icon": "dices",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": []
+  },
+  {
+    "id": "body-fat-calculator",
+    "title": "Body Fat Calculator",
+    "description": "Calculate your exact body fat percentage using the highly accurate U.S. Navy Method. See where you fall on the fitness spectrum.",
+    "seoTitle": "Body Fat Calculator: US Navy Method",
+    "category": "health",
+    "icon": "activity",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "bmi-calculator",
+      "calorie-calculator"
+    ]
+  },
+  {
+    "id": "bmr-calculator",
+    "title": "BMR Calculator",
+    "description": "Calculate your Basal Metabolic Rate (BMR) and your Total Daily Energy Expenditure (TDEE) to see exactly how many calories you burn in a day.",
+    "seoTitle": "BMR Calculator: Find Your Basal Metabolic Rate",
+    "category": "health",
+    "icon": "flame",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "calorie-calculator",
+      "bmi-calculator"
+    ]
+  },
+  {
+    "id": "interest-calculator",
+    "title": "Interest Calculator",
+    "description": "Calculate simple and compound interest. See exactly how much your money will grow over time with interactive charts.",
+    "seoTitle": "Interest Calculator: Simple & Compound Growth",
+    "category": "financial",
+    "icon": "trending-up",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "loan-calculator",
+      "investment-calculator"
+    ]
+  },
+  {
+    "id": "investment-calculator",
+    "title": "Investment Calculator",
+    "description": "Project your future wealth. See how your starting principal and monthly contributions grow exponentially over time with compound interest.",
+    "seoTitle": "Investment Calculator: Wealth & Growth Projection",
+    "category": "financial",
+    "icon": "target",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "interest-calculator",
+      "salary-calculator"
+    ]
+  },
+  {
+    "id": "date-calculator",
+    "title": "Date Calculator",
+    "description": "Calculate the exact duration between two dates, or easily add/subtract days, weeks, months, and years from any specific date.",
+    "seoTitle": "Date Calculator: Add, Subtract, & Find Days Between",
+    "category": "other",
+    "icon": "calendar",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "age-calculator"
+    ]
+  },
+  {
+    "id": "time-calculator",
+    "title": "Time Calculator",
+    "description": "Add or subtract times, or calculate the exact duration between two times. Automatically converts to decimals for payroll and timesheets.",
+    "seoTitle": "Time Calculator: Add, Subtract & Duration",
+    "category": "other",
+    "icon": "clock",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "date-calculator"
+    ]
+  },
+  {
+    "id": "gpa-calculator",
+    "title": "GPA Calculator",
+    "description": "Calculate your high school or college GPA. See your semester GPA and learn exactly how your current classes will affect your cumulative GPA.",
+    "seoTitle": "GPA Calculator: High School & College Grades",
+    "category": "other",
+    "icon": "graduation-cap",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "percentage-calculator"
+    ]
+  },
+  {
+    "id": "grade-calculator",
+    "title": "Grade Calculator",
+    "description": "Calculate exactly what score you need on your final exam to pass the class or hit your target grade.",
+    "seoTitle": "Grade Calculator: Final Exam Target Finder",
+    "category": "other",
+    "icon": "target",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "gpa-calculator"
+    ]
+  },
+  {
+    "id": "ideal-weight-calculator",
+    "title": "Ideal Weight Calculator",
+    "description": "Calculate your ideal body weight based on clinical formulas (Devine, Robinson, Miller, Hamwi) and discover your healthy BMI range.",
+    "seoTitle": "Ideal Weight Calculator: Target Weight Formulas",
+    "category": "health",
+    "icon": "scale",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "bmi-calculator",
+      "body-fat-calculator"
+    ]
+  },
+  {
+    "id": "pace-calculator",
+    "title": "Pace Calculator",
+    "description": "Calculate your running pace, finish time, or distance for your next 5K, Half Marathon, or Marathon.",
+    "seoTitle": "Pace Calculator for Runners: Time & Distance",
+    "category": "health",
+    "icon": "footprints",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "calorie-calculator"
+    ]
+  },
+  {
+    "id": "macros-calculator",
+    "title": "MACROS Calculator",
+    "description": "Calculate your exact daily protein, carbohydrate, and fat targets based on your specific goal (lose fat, build muscle, or maintain).",
+    "seoTitle": "MACROS Calculator: Find Your Ideal Diet Split",
+    "category": "health",
+    "icon": "pie-chart",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "calorie-calculator",
+      "bmr-calculator"
+    ]
+  },
+  {
+    "id": "payment-calculator",
+    "title": "Payment Calculator",
+    "description": "Calculate your fixed monthly loan payments. Instantly see your total interest costs and discover your exact debt-free date.",
+    "seoTitle": "Payment Calculator: Monthly Loan Payments",
+    "category": "financial",
+    "icon": "dollar-sign",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "loan-calculator",
+      "mortgage-calculator"
+    ]
+  },
+  {
+    "id": "retirement-calculator",
+    "title": "Retirement Calculator",
+    "description": "Project your nest egg growth and see if you are on track to hit your retirement goals using the 4% rule.",
+    "seoTitle": "Retirement Calculator: 4% Rule Planner",
+    "category": "financial",
+    "icon": "sunset",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "investment-calculator",
+      "interest-calculator"
+    ]
+  },
+  {
+    "id": "amortization-calculator",
+    "title": "Amortization Calculator",
+    "description": "Generate a visual amortization schedule. See exactly how much time and money you can save by making extra principal payments.",
+    "seoTitle": "Amortization Calculator & Schedule Generator",
+    "category": "financial",
+    "icon": "table",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "mortgage-calculator",
+      "payment-calculator"
+    ]
+  },
+  {
+    "id": "inflation-calculator",
+    "title": "Inflation Calculator",
+    "description": "Calculate historical US inflation using CPI data, or project forward to see how inflation destroys purchasing power over time.",
+    "seoTitle": "US Inflation Calculator: Historical & Forward CPI",
+    "category": "financial",
+    "icon": "trending-down",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "retirement-calculator",
+      "salary-calculator"
+    ]
+  },
+  {
+    "id": "triangle-calculator",
+    "title": "Triangle Calculator",
+    "description": "Solve any triangle instantly. Enter your known sides and angles (SSS, SAS, ASA, AAS) to find the missing values and calculate the area.",
+    "seoTitle": "Triangle Calculator: Solve SSS, SAS, ASA",
+    "category": "math",
+    "icon": "triangle",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "fraction-calculator",
+      "percentage-calculator"
+    ]
+  },
+  {
+    "id": "standard-deviation-calculator",
+    "title": "Standard Deviation Calculator",
+    "description": "Calculate sample and population standard deviation, variance, and mean with step-by-step mathematical breakdowns.",
+    "seoTitle": "Standard Deviation Calculator (Sample & Population)",
+    "category": "math",
+    "icon": "sigma",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "random-number-generator"
+    ]
+  },
+  {
+    "id": "margin-calculator",
+    "title": "Margin Calculator",
+    "description": "Calculate gross profit, profit margin, and markup. Enter any two values to instantly solve for the rest.",
+    "seoTitle": "Margin Calculator: Profit Margin vs Markup",
+    "category": "financial",
+    "icon": "shopping-bag",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "percentage-calculator",
+      "salary-calculator"
+    ]
+  },
+  {
+    "id": "compound-interest-calculator",
+    "title": "Compound Interest Calculator",
+    "description": "Visualize the snowball effect of compound interest. Calculate future value based on initial deposits, monthly contributions, and compound frequency.",
+    "seoTitle": "Compound Interest Calculator: Daily, Monthly, Yearly",
+    "category": "financial",
+    "icon": "trending-up",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "investment-calculator",
+      "retirement-calculator"
+    ]
+  },
+  {
+    "id": "sales-tax-calculator",
+    "title": "Sales Tax Calculator",
+    "description": "Bi-directional calculator to easily add sales tax to a price, or extract the original price from a tax-included total.",
+    "seoTitle": "Sales Tax Calculator & Reverse Extractor",
+    "category": "financial",
+    "icon": "shopping-cart",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "percentage-calculator",
+      "salary-calculator"
+    ]
+  },
+  {
+    "id": "401k-calculator",
+    "title": "401(k) Calculator",
+    "description": "Project your 401(k) retirement savings. Visualize the exact value of your employer match and the snowball effect of compound interest.",
+    "seoTitle": "401(k) Calculator with Employer Match",
+    "category": "financial",
+    "icon": "briefcase",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "retirement-calculator",
+      "compound-interest-calculator"
+    ]
+  },
+  {
+    "id": "pregnancy-calculator",
+    "title": "Pregnancy Calculator",
+    "description": "Calculate your estimated due date (EDD) based on LMP, conception date, IVF transfer, or ultrasound. View your trimester timeline.",
+    "seoTitle": "Pregnancy Due Date Calculator & Timeline",
+    "category": "fitness",
+    "icon": "baby",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "date-calculator",
+      "age-calculator"
+    ]
+  },
+  {
+    "id": "tdee-calculator",
+    "title": "TDEE Calculator",
+    "description": "Calculate your Total Daily Energy Expenditure to find your maintenance calories. Set goals to cut, bulk, or maintain with optimal macro splits.",
+    "seoTitle": "TDEE Calculator: Total Daily Energy Expenditure",
+    "category": "fitness",
+    "icon": "activity",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "calorie-calculator",
+      "bmr-calculator",
+      "macros-calculator"
+    ]
+  },
+  {
+    "id": "area-calculator",
+    "title": "Area Calculator",
+    "description": "Calculate the area of a rectangle, square, circle, triangle, or parallelogram. See formulas and step-by-step math.",
+    "seoTitle": "Area Calculator for Geometric Shapes",
+    "category": "math",
+    "icon": "box-select",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "triangle-calculator",
+      "scientific-calculator"
+    ]
+  },
+  {
+    "id": "volume-calculator",
+    "title": "Volume Calculator",
+    "description": "Calculate the volume of a box, cube, cylinder, sphere, or cone. Visualize shapes in 3D and see step-by-step math.",
+    "seoTitle": "Volume Calculator for 3D Shapes",
+    "category": "math",
+    "icon": "database",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "area-calculator",
+      "scientific-calculator"
+    ]
+  },
+  {
+    "id": "quadratic-formula-calculator",
+    "title": "Quadratic Formula Calculator",
+    "description": "Solve quadratic equations step-by-step. Discover real and complex roots and learn how to use the discriminant.",
+    "seoTitle": "Quadratic Formula Calculator with Steps",
+    "category": "math",
+    "icon": "function-square",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "scientific-calculator",
+      "fraction-calculator"
+    ]
+  },
+  {
+    "id": "tip-calculator",
+    "title": "Tip Calculator",
+    "description": "Calculate restaurant tips instantly. Split the bill among friends and see exactly how much each person owes.",
+    "seoTitle": "Tip Calculator & Bill Splitter",
+    "category": "financial",
+    "icon": "receipt",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "percentage-calculator",
+      "sales-tax-calculator"
+    ]
+  },
+  {
+    "id": "password-generator",
+    "title": "Password Generator",
+    "description": "Generate highly secure passwords and memorable passphrases. 100% client-side security.",
+    "seoTitle": "Secure Random Password & Passphrase Generator",
+    "category": "other",
+    "icon": "key-round",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "random-number-generator"
+    ]
+  },
+  {
+    "id": "currency-calculator",
+    "title": "Currency Calculator",
+    "description": "Convert between global currencies instantly. Check exchange rates for USD, EUR, GBP, JPY, and more.",
+    "seoTitle": "Currency Converter & Exchange Rate Calculator",
+    "category": "financial",
+    "icon": "globe",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "inflation-calculator"
+    ]
+  },
+  {
+    "id": "income-tax-calculator",
+    "title": "Income Tax Calculator",
+    "description": "Calculate your true take-home pay. See a detailed breakdown of your federal, state, and FICA taxes based on 2024 IRS brackets.",
+    "seoTitle": "2024 Income Tax & Take-Home Pay Calculator",
+    "category": "financial",
+    "icon": "landmark",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "salary-calculator",
+      "paycheck-calculator"
+    ]
+  },
+  {
+    "id": "house-affordability-calculator",
+    "title": "House Affordability Calculator",
+    "description": "Find out exactly how much house you can afford based on your income and existing debt using the 28/36 rule.",
+    "seoTitle": "House Affordability Calculator: How Much House Can I Afford?",
+    "category": "financial",
+    "icon": "home",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "mortgage-calculator",
+      "loan-calculator"
+    ]
+  },
+  {
+    "id": "savings-calculator",
+    "title": "Savings Calculator",
+    "description": "Calculate how much your savings will grow over time with compound interest, or reverse-engineer exactly how much you need to save to hit a goal.",
+    "seoTitle": "Savings & Goal Calculator: High Yield Interest",
+    "category": "financial",
+    "icon": "piggy-bank",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "compound-interest-calculator",
+      "investment-calculator"
+    ]
+  },
+  {
+    "id": "rent-calculator",
+    "title": "Rent Calculator",
+    "description": "Calculate how much rent you can afford based on the 30% rule, or see exactly what salary you need to get approved for a specific apartment.",
+    "seoTitle": "Rent Affordability Calculator: How Much Rent Can I Afford?",
+    "category": "financial",
+    "icon": "home",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "salary-calculator",
+      "budget-calculator"
+    ]
+  },
+  {
+    "id": "ovulation-calculator",
+    "title": "Ovulation Calculator",
+    "description": "Calculate your ovulation day and fertile window with a visual cycle calendar. Track your period and plan accordingly.",
+    "seoTitle": "Ovulation Calculator: Find Your Fertile Window & Ovulation Day",
+    "category": "health",
+    "icon": "heart",
+    "isEmbeddable": false,
+    "status": "published",
+    "related": [
+      "pregnancy-calculator",
+      "due-date-calculator"
+    ]
+  },
+  {
+    "id": "blood-pressure-calculator",
+    "title": "Blood Pressure Calculator",
+    "description": "Check your blood pressure reading against AHA guidelines to find out if your BP is normal, elevated, or dangerously high.",
+    "seoTitle": "Blood Pressure Calculator: Check Your BP Reading (AHA Guidelines)",
+    "category": "health",
+    "icon": "activity",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "bmi-calculator",
+      "calorie-calculator"
+    ]
+  },
+  {
+    "id": "protein-calculator",
+    "title": "Protein Calculator",
+    "description": "Calculate your optimal daily protein intake based on your weight, activity level, and fitness goals (muscle building, fat loss, maintenance).",
+    "seoTitle": "Protein Calculator: Daily Protein Intake for Muscle & Fat Loss",
+    "category": "health",
+    "icon": "dumbbell",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "tdee-calculator",
+      "macros-calculator"
+    ]
+  },
+  {
+    "id": "average-calculator",
+    "title": "Average Calculator",
+    "description": "Calculate mean, median, mode, range, standard deviation and more. Paste numbers directly from a spreadsheet.",
+    "seoTitle": "Average Calculator: Mean, Median, Mode & Statistics",
+    "category": "math",
+    "icon": "bar-chart-2",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "standard-deviation-calculator",
+      "scientific-calculator"
+    ]
+  },
+  {
+    "id": "distance-calculator",
+    "title": "Distance Calculator",
+    "description": "Convert distances between miles, kilometers, meters, feet, inches, yards, nautical miles, and more in an instant.",
+    "seoTitle": "Distance Converter: Miles to Kilometers, Feet to Meters & More",
+    "category": "math",
+    "icon": "ruler",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "pace-calculator",
+      "area-calculator"
+    ]
+  },
+  {
+    "id": "molar-mass-calculator",
+    "title": "Molar Mass Calculator",
+    "description": "Calculate the molar mass of any chemical compound.",
+    "seoTitle": "Molar Mass Calculator: Chemical Formula Weight",
+    "category": "chemistry",
+    "icon": "flask-conical",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "mole-calculator"
+    ]
+  },
+  {
+    "id": "empirical-formula-calculator",
+    "title": "Empirical Formula Calculator",
+    "description": "Calculate the empirical formula of a compound from percent composition.",
+    "seoTitle": "Empirical Formula Calculator: Percent Composition",
+    "category": "chemistry",
+    "icon": "flask-conical",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "molar-mass-calculator"
+    ]
+  },
+  {
+    "id": "mole-calculator",
+    "title": "Mole Calculator",
+    "description": "Convert between moles, grams, and atoms/molecules.",
+    "seoTitle": "Mole Calculator: Grams to Moles Conversion",
+    "category": "chemistry",
+    "icon": "flask-conical",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "molar-mass-calculator"
+    ]
+  },
+  {
+    "id": "percent-yield-calculator",
+    "title": "Percent Yield Calculator",
+    "description": "Calculate theoretical yield, actual yield, and percent yield.",
+    "seoTitle": "Percent Yield Calculator: Chemistry Reaction Yield",
+    "category": "chemistry",
+    "icon": "flask-conical",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "mole-calculator"
+    ]
+  },
+  {
+    "id": "ph-calculator",
+    "title": "pH Calculator",
+    "description": "Calculate pH, pOH, [H+], and [OH-] concentrations.",
+    "seoTitle": "pH Calculator: Hydrogen Ion Concentration",
+    "category": "chemistry",
+    "icon": "flask-conical",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": []
+  },
+  {
+    "id": "electron-configuration-calculator",
+    "title": "Electron Configuration Calculator",
+    "description": "Find the electron configuration of any element on the periodic table.",
+    "seoTitle": "Electron Configuration Calculator & Chart",
+    "category": "chemistry",
+    "icon": "flask-conical",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": []
+  },
+  {
+    "id": "half-life-calculator",
+    "title": "Half-Life Calculator",
+    "description": "Calculate radioactive decay and half-life duration.",
+    "seoTitle": "Half-Life Calculator: Radioactive Decay",
+    "category": "chemistry",
+    "icon": "flask-conical",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": []
+  },
+  {
+    "id": "kinematics-calculator",
+    "title": "Kinematics Calculator",
+    "description": "Solve 1D kinematics equations for velocity, acceleration, time, and distance.",
+    "seoTitle": "Kinematics Calculator: 1D Motion Equations",
+    "category": "physics",
+    "icon": "rocket",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "velocity-calculator"
+    ]
+  },
+  {
+    "id": "projectile-motion-calculator",
+    "title": "Projectile Motion Calculator",
+    "description": "Calculate range, max height, and time of flight for a projectile.",
+    "seoTitle": "Projectile Motion Calculator: Trajectory Physics",
+    "category": "physics",
+    "icon": "rocket",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "kinematics-calculator"
+    ]
+  },
+  {
+    "id": "velocity-calculator",
+    "title": "Velocity Calculator",
+    "description": "Calculate velocity, distance, and time.",
+    "seoTitle": "Velocity Calculator: Speed, Distance, Time",
+    "category": "physics",
+    "icon": "rocket",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "kinematics-calculator"
+    ]
+  },
+  {
+    "id": "kinetic-energy-calculator",
+    "title": "Kinetic Energy Calculator",
+    "description": "Calculate kinetic energy from mass and velocity.",
+    "seoTitle": "Kinetic Energy Calculator: Mass & Velocity",
+    "category": "physics",
+    "icon": "zap",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "potential-energy-calculator"
+    ]
+  },
+  {
+    "id": "newtons-second-law-calculator",
+    "title": "Newton's Second Law Calculator",
+    "description": "Calculate Force, Mass, or Acceleration using F=ma.",
+    "seoTitle": "Newton's Second Law Calculator (F=ma)",
+    "category": "physics",
+    "icon": "zap",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": []
+  },
+  {
+    "id": "potential-energy-calculator",
+    "title": "Potential Energy Calculator",
+    "description": "Calculate gravitational potential energy.",
+    "seoTitle": "Potential Energy Calculator (PE = mgh)",
+    "category": "physics",
+    "icon": "zap",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "kinetic-energy-calculator"
+    ]
+  },
+  {
+    "id": "density-calculator",
+    "title": "Density Calculator",
+    "description": "Calculate density, mass, and volume.",
+    "seoTitle": "Density Calculator: Mass & Volume Conversion",
+    "category": "physics",
+    "icon": "box",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "volume-calculator"
+    ]
+  },
+  {
+    "id": "scientific-notation-calculator",
+    "title": "Scientific Notation Calculator",
+    "description": "Convert numbers to scientific notation and perform math operations.",
+    "seoTitle": "Scientific Notation Calculator & Converter",
+    "category": "math",
+    "icon": "calculator",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": []
+  },
+  {
+    "id": "log-calculator",
+    "title": "Log Calculator",
+    "description": "Calculate logarithms (log, ln) for any base.",
+    "seoTitle": "Logarithm Calculator: Log & Natural Log (ln)",
+    "category": "math",
+    "icon": "calculator",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": []
+  },
+  {
+    "id": "matrix-calculator",
+    "title": "Matrix Calculator",
+    "description": "Perform matrix addition, multiplication, and find determinants.",
+    "seoTitle": "Matrix Calculator: Determinant & Multiplication",
+    "category": "math",
+    "icon": "grid",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": []
+  },
+  {
+    "id": "p-value-calculator",
+    "title": "P-value Calculator",
+    "description": "Calculate P-value from Z, T, or Chi-Square scores.",
+    "seoTitle": "P-value Calculator: Statistical Significance",
+    "category": "math",
+    "icon": "bar-chart-2",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "z-score-calculator"
+    ]
+  },
+  {
+    "id": "z-score-calculator",
+    "title": "Z-score Calculator",
+    "description": "Calculate standard scores and probabilities.",
+    "seoTitle": "Z-score Calculator: Standard Distribution",
+    "category": "math",
+    "icon": "bar-chart-2",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "p-value-calculator"
+    ]
+  },
+  {
+    "id": "exponent-calculator",
+    "title": "Exponent Calculator",
+    "description": "Calculate exponents, powers, and roots.",
+    "seoTitle": "Exponent Calculator: Powers & Roots",
+    "category": "math",
+    "icon": "calculator",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": [
+      "log-calculator"
+    ]
+  },
+  {
+    "id": "permutation-combination-calculator",
+    "title": "Permutation & Combination Calculator",
+    "description": "Calculate nPr and nCr for statistics and probability.",
+    "seoTitle": "Permutation & Combination Calculator (nPr / nCr)",
+    "category": "math",
+    "icon": "bar-chart-2",
+    "isEmbeddable": true,
+    "status": "published",
+    "related": []
+  }
+]

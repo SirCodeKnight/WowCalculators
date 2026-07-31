@@ -1,0 +1,41 @@
+---
+import { getCollection } from 'astro:content';
+import CalculatorWrapper from '../../components/calculators/CalculatorWrapper';
+import calculatorsData from '../../data/calculators.json';
+
+export async function getStaticPaths() {
+  const publishedTools = calculatorsData.filter(calc => calc.status === 'published' && calc.isEmbeddable);
+  
+  return publishedTools.map((calcMeta) => {
+    return {
+      params: { slug: calcMeta.id },
+      props: { calcMeta },
+    };
+  });
+}
+
+const { calcMeta } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="robots" content="noindex, nofollow" />
+		<title>{calcMeta.title} - Embed</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+		<style>
+			@import "../../styles/global.css";
+			body {
+				background-color: transparent !important;
+				padding: 1rem;
+			}
+		</style>
+	</head>
+	<body class="font-sans">
+		<CalculatorWrapper slug={calcMeta.id} client:load />
+	</body>
+</html>

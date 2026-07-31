@@ -1,0 +1,189 @@
+---
+import { getCollection, render } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import CalculatorWrapper from '../components/calculators/CalculatorWrapper';
+import calculatorsData from '../data/calculators.json';
+
+export async function getStaticPaths() {
+  const contentEntries = await getCollection('calculators');
+  
+  // We only generate pages for 'published' tools
+  const publishedTools = calculatorsData.filter(calc => calc.status === 'published');
+  
+  return publishedTools.map((calcMeta) => {
+    const content = contentEntries.find(entry => entry.id === calcMeta.id);
+    return {
+      params: { slug: calcMeta.id },
+      props: { calcMeta, content },
+    };
+  });
+}
+
+const { calcMeta, content } = Astro.props;
+let Content;
+const siteUrl = "http://wowcalculators.in";
+
+// Category labels for breadcrumb
+const categoryLabels: Record<string, string> = {
+  financial: 'Financial Calculators',
+  health: 'Health & Fitness Calculators',
+  fitness: 'Health & Fitness Calculators',
+  math: 'Math Calculators',
+  other: 'Other Calculators',
+};
+
+// Build JSON-LD schemas array
+const schemas: object[] = [];
+
+// 1. BreadcrumbList schema
+schemas.push({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": siteUrl
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": categoryLabels[calcMeta.category] || 'Calculators',
+      "item": `${siteUrl}/#${calcMeta.category}`
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": calcMeta.title,
+      "item": `${siteUrl}/${calcMeta.id}/`
+    }
+  ]
+});
+
+// 2. WebApplication schema
+schemas.push({
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": calcMeta.title,
+  "description": calcMeta.description,
+  "url": `${siteUrl}/${calcMeta.id}/`,
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "All",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "WowCalculators",
+    "url": siteUrl
+  }
+});
+
+// 3. FAQ schema (if content has FAQ)
+if (content) {
+  const rendered = await render(content);
+  Content = rendered.Content;
+  
+  if (content.data.faq && content.data.faq.length > 0) {
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": content.data.faq.map((item: any) => ({
+        "@type": "Question",
+        "name": item.question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": item.answer
+        }
+      }))
+    });
+  }
+}
+
+// Find related calculators for internal linking
+const relatedCalcs = (calcMeta.related || [])
+  .map((id: string) => calculatorsData.find(c => c.id === id))
+  .filter(Boolean);
+---
+
+<Layout
+  title={`${calcMeta.seoTitle || calcMeta.title} | WowCalculators`}
+  description={calcMeta.description}
+  canonicalSlug={`${calcMeta.id}/`}
+  jsonLd={schemas}
+>
+
+  <!-- Breadcrumb Navigation -->
+  <nav style="max-width: 900px; margin: 0 auto; padding: 20px 20px 0 20px; font-family: Arial, sans-serif; font-size: 14px;" aria-label="Breadcrumb">
+    <ol style="list-style: none; padding: 0; margin: 0; display: flex; gap: 8px;">
+      <li>
+        <a href="/" style="color: #0066cc; text-decoration: none;">Home</a>
+      </li>
+      <li style="color: #999;">/</li>
+      <li>
+        <a href={`/#${calcMeta.category}`} style="color: #0066cc; text-decoration: none;">
+          {categoryLabels[calcMeta.category] || 'Calculators'}
+        </a>
+      </li>
+      <li style="color: #999;">/</li>
+      <li style="color: #333; font-weight: bold;" aria-current="page">{calcMeta.title}</li>
+    </ol>
+  </nav>
+
+  <!-- Page Header -->
+  <div style="max-w-6xl mx-auto px-6 mb-10 pt-4 font-family: Arial, sans-serif;">
+    <h1 style="font-size: 24px; color: #0d3a73; margin-bottom: 10px;">{calcMeta.title}</h1>
+    <p style="font-size: 14px; color: #333;">{calcMeta.description}</p>
+  </div>
+
+  <!-- Calculator Widget -->
+  <div class="max-w-6xl mx-auto px-6 mb-16">
+    <CalculatorWrapper slug={calcMeta.id} client:load />
+  </div>
+
+  <!-- Article Content -->
+  {Content && (
+    <article style="max-width: 900px; margin: 0 auto; padding: 0 20px 40px 20px; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.6; color: #333;">
+      <div>
+        <Content />
+      </div>
+    </article>
+  )}
+
+  <!-- FAQ Section -->
+  {content?.data.faq && content.data.faq.length > 0 && (
+    <section style="max-width: 900px; margin: 0 auto; padding: 0 20px 40px 20px; font-family: Arial, sans-serif;" aria-label="Frequently Asked Questions">
+      <div>
+        <h2 style="font-size: 20px; color: #0d3a73; margin-bottom: 20px;">Frequently Asked Questions</h2>
+        <div>
+          {content.data.faq.map((item: any, index: number) => (
+            <div style="margin-bottom: 15px;">
+              <h3 style="font-size: 16px; font-weight: bold; color: #333; margin-bottom: 5px;">{item.question}</h3>
+              <p style="font-size: 14px; color: #444; line-height: 1.5; margin: 0;">{item.answer}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- Related Calculators -->
+  {relatedCalcs.length > 0 && (
+    <section style="max-width: 900px; margin: 0 auto; padding: 0 20px 40px 20px; font-family: Arial, sans-serif;" aria-label="Related Calculators">
+      <h2 style="font-size: 20px; color: #0d3a73; margin-bottom: 15px;">Related Calculators</h2>
+      <ul style="list-style: none; padding: 0; margin: 0;">
+        {relatedCalcs.map((related: any) => (
+          <li style="margin-bottom: 5px;">
+            <a href={`/${related.id}/`} style="color: #0066cc; text-decoration: none; font-size: 14px;">
+              {related.title}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+</Layout>
