@@ -71,6 +71,7 @@ const PValueCalculator = lazy(() => import('./PValueCalculator'));
 const ZScoreCalculator = lazy(() => import('./ZScoreCalculator'));
 const ExponentCalculator = lazy(() => import('./ExponentCalculator'));
 const PermutationCombinationCalculator = lazy(() => import('./PermutationCombinationCalculator'));
+const ConcreteVolumeCalculator = lazy(() => import('./ConcreteVolumeCalculator'));
 
 const components: Record<string, React.LazyExoticComponent<any>> = {
   'mortgage-calculator': MortgageCalculator,
@@ -143,6 +144,7 @@ const components: Record<string, React.LazyExoticComponent<any>> = {
   'z-score-calculator': ZScoreCalculator,
   'exponent-calculator': ExponentCalculator,
   'permutation-combination-calculator': PermutationCombinationCalculator,
+  'concrete-volume-calculator': ConcreteVolumeCalculator,
 };
 
 
