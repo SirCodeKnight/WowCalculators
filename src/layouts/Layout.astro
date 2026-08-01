@@ -21,7 +21,7 @@ const {
 	hideBanner = false
 } = Astro.props;
 
-const siteUrl = "http://wowcalculators.in";
+const siteUrl = "https://www.wowcalculators.in";
 const canonicalUrl = `${siteUrl}/${canonicalSlug}`.replace(/\/+$/, '') || siteUrl;
 const fullOgImage = ogImage.startsWith('http') ? ogImage : `${siteUrl}${ogImage}`;
 

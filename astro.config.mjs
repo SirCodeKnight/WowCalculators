@@ -7,8 +7,13 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'http://wowcalculators.in',
-  integrations: [react(), sitemap()],
+  site: 'https://www.wowcalculators.in',
+  integrations: [
+    react(), 
+    sitemap({
+      filter: (page) => !page.includes('/widgets/')
+    })
+  ],
   vite: {
     plugins: [tailwindcss()],
   },

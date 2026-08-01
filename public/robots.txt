@@ -43,4 +43,4 @@ Allow: /*.woff2$
 # 4. XML Sitemaps
 # ------------------------------------------
 # Pointing bots directly to the master sitemap index
-Sitemap: http://wowcalculators.in/sitemap-index.xml
+Sitemap: https://www.wowcalculators.in/sitemap-index.xml
