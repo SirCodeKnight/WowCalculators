@@ -1,5 +1,16 @@
 [
   {
+    "id": "blox-fruits-value-calculator",
+    "title": "Blox Fruits Value Calculator",
+    "description": "Free online W/F/L trade calculator and value list for the Roblox game Blox Fruits. Instantly check if your fruit and gamepass trades are fair.",
+    "seoTitle": "Blox Fruits Value Calculator: Trade Checker & Values",
+    "category": "gaming",
+    "icon": "gamepad-2",
+    "isEmbeddable": false,
+    "status": "published",
+    "related": []
+  },
+  {
     "id": "mortgage-calculator",
     "title": "Mortgage Calculator",
     "description": "Free online mortgage calculator to estimate your monthly payments including taxes, insurance, PMI, and HOA fees.",

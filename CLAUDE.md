@@ -20,3 +20,26 @@ Consult these guides before working on related tasks:
 - [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
 - [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
 - [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+
+## SEO Best Practices
+
+Never conclude that a website is fully correct or SEO-complete after checking only a sitemap or a search result.
+
+Always perform a complete technical SEO audit before making conclusions.
+
+Verify:
+- Canonical URLs
+- Robots.txt
+- Meta robots
+- Sitemap validity
+- HTTP status codes
+- Redirect chains
+- Structured data
+- Internal links
+- Duplicate metadata
+- Crawlability
+- Indexability
+- Page performance
+- Accessibility
+
+If any check cannot be verified, explicitly state that it could not be verified instead of assuming it is correct.

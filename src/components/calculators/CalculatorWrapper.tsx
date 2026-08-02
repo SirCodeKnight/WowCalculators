@@ -1,5 +1,6 @@
 import React, { Suspense, lazy } from 'react';
 
+const BloxFruitsCalculator = lazy(() => import('./BloxFruitsCalculator'));
 const MortgageCalculator = lazy(() => import('./MortgageCalculator'));
 const AutoLoanCalculator = lazy(() => import('./AutoLoanCalculator'));
 const BmiCalculator = lazy(() => import('./BmiCalculator'));
@@ -74,6 +75,7 @@ const PermutationCombinationCalculator = lazy(() => import('./PermutationCombina
 const ConcreteVolumeCalculator = lazy(() => import('./ConcreteVolumeCalculator'));
 
 const components: Record<string, React.LazyExoticComponent<any>> = {
+  'blox-fruits-value-calculator': BloxFruitsCalculator,
   'mortgage-calculator': MortgageCalculator,
   'auto-loan-calculator': AutoLoanCalculator,
   'bmi-calculator': BmiCalculator,

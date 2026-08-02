@@ -114,7 +114,28 @@ const relatedCalcs = (calcMeta.related || [])
   description={calcMeta.description}
   canonicalSlug={`${calcMeta.id}/`}
   jsonLd={schemas}
+  hideBanner={calcMeta.id === 'blox-fruits-value-calculator'}
 >
+  {calcMeta.id === 'blox-fruits-value-calculator' && (
+    <style is:global>
+      body {
+        background-color: #0b0b0e !important;
+        color: #ffffff !important;
+      }
+      nav a { color: #a855f7 !important; }
+      nav li { color: #6b7280 !important; }
+      h1 { color: #ffffff !important; }
+      h2, h3 { color: #e5e7eb !important; }
+      p { color: #9ca3af !important; }
+      article, section { color: #9ca3af !important; }
+      
+      /* Dark mode footer override just for this page */
+      footer {
+        background-color: #050507 !important;
+        border-top-color: #a855f7 !important;
+      }
+    </style>
+  )}
 
   <!-- Breadcrumb Navigation -->
   <nav style="max-width: 900px; margin: 0 auto; padding: 20px 20px 0 20px; font-family: Arial, sans-serif; font-size: 14px;" aria-label="Breadcrumb">
